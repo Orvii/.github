@@ -32,6 +32,15 @@ Seven repos, one method: measure, cite, publish, correct.
 - Urgent fixes may be merged before review when necessary; follow-up review is required.
 - Review requirements do not replace evidence, tests, or repository-specific release gates.
 
+## Optimization PRs
+
+If a contribution is an optimization, include all of the following:
+
+1. **Time it before and after.** Measure both states on the same machine, runtime, profile, and date.
+2. **State the floor.** Report the fastest result you achieved and explain why it is the floor — what bottleneck or limit prevents going further.
+3. **Do not touch tests without permission.** Leave the old test suite unchanged unless a reviewer explicitly approves modifications. You can create new tests according to improvement.
+4. **Give a detailed breakdown.** Document the exact changes, why they reduce work, and the full setup needed to reproduce the numbers.
+
 ## How to start
 
 Open an issue on the target repo describing the finding and its evidence before writing prose — half of all proposed notes die there, cheaply. If it survives the issue, the PR is usually one file.
