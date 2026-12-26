@@ -24,6 +24,14 @@ Seven repos, one method: measure, cite, publish, correct.
 4. **English** in all public artifacts; the house style is plain sentences over adjectives.
 5. Small PRs. One belief, one note, one harness row. Reviewable beats comprehensive.
 
+## Review policy
+
+- Substantive changes require at least one independent reviewer.
+- Critical architectural and security changes require two independent reviewers.
+- Minor documentation and typo fixes may be self-merged.
+- Urgent fixes may be merged before review when necessary; follow-up review is required.
+- Review requirements do not replace evidence, tests, or repository-specific release gates.
+
 ## How to start
 
 Open an issue on the target repo describing the finding and its evidence before writing prose — half of all proposed notes die there, cheaply. If it survives the issue, the PR is usually one file.
