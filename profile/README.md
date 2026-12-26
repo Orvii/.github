@@ -5,14 +5,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="hero.svg">
-  <img alt="Orvii — Open, Research, Vision, Innovation &amp; Ideas — an independent two-person research collective" src="hero.svg">
+  <img alt="Orvii — Open, Research, Vision, Innovation &amp; Ideas — an independent three-person research collective" src="hero.svg">
 </picture>
 
 # Orvii
 
 **Open, Research, Vision, Innovation & Ideas.**
 
-Orvii is a two-person collective. Building useful, experimental and open-source software together. We publish what we learn while building it: the measurements, the dead ends, and the numbers that surprised us. Not a company, not a content channel. A lab notebook with a compiler.
+Orvii is a three-person collective. Building useful, experimental and open-source software together. We publish what we learn while building it: the measurements, the dead ends, and the numbers that surprised us. Not a company, not a content channel. A lab notebook with a compiler.
 
 The name is the method. Five letters, one feedback loop:
 
@@ -27,7 +27,9 @@ The name is the method. Five letters, one feedback loop:
 - **Innovation** — the boring kind: fewer moving parts, faster paths, crash-safe state.
 - **Ideas** — written down, argued about, tested. Unwritten ideas are just weather.
 
-`est. 2026 · Türkiye · two developers · open source by default`
+`est. 2026 · Türkiye · three developers · open source by default`
+
+In December 2026, [vrdons](https://github.com/vrdons) joined the collective, bringing the team to three.
 
 ## What we are building
 
@@ -84,7 +86,7 @@ Cache-hit economics vary wildly across providers, and small request-shape change
 The thesis behind ts-lto, generalized: behavioral equivalence as a first-class, machine-checked artifact for program transformations. Where does equivalence testing scale, where does it explode combinatorially, and what is the cheapest sound approximation?
 
 **4. Small-lab methodology.**
-What can a two-person team with no GPU cluster legitimately contribute to a field dominated by compute? Our working answer: *observation and verification* — telemetry, harnesses, equivalence gates — the parts of science that need rigor, not flops. We write this down as we learn whether it's true.
+What can a three-person team with no GPU cluster legitimately contribute to a field dominated by compute? Our working answer: *observation and verification* — telemetry, harnesses, equivalence gates — the parts of science that need rigor, not flops. We write this down as we learn whether it's true.
 
 ## The loop
 
@@ -100,7 +102,7 @@ What can a two-person team with no GPU cluster legitimately contribute to a fiel
 - **Small ships.** A finding published today beats a magnum opus published never. Repos start small and grow in public.
 - **Root cause over symptom.** A fixed bug ships together with the test that would have caught it. Patches that don't outlive their author aren't fixes.
 - **Honest labels.** Alpha means alpha. Small numbers get published as-is; the trend line is the point, not the vanity metric.
-- **Two reviewers minimum.** Every human in the collective reviews the other's work. No self-merges on anything that ships.
+- **Two reviewers minimum.** Members of the collective review one another's work. No self-merges on anything that ships.
 
 ## Field notes
 
@@ -108,7 +110,7 @@ Findings land in [Orvii Discussions](https://github.com/orgs/Orvii/discussions) 
 
 ## Collaborate
 
-Orvii is two people, but the notebook is public. If you want in:
+Orvii is three people, but the notebook is public. If you want in:
 
 - **Reproduce something.** Pick any published measurement, rerun it, and tell us where it breaks. Falsification is collaboration.
 - **Argue in Discussions.** Open a thread on any agenda item. We answer with data or with "we don't know yet" — both are useful.

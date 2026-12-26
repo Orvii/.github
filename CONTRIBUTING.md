@@ -1,6 +1,6 @@
 # Contributing to Orvii
 
-Orvii is a two-person collective. Everything public lives in this organization; everything here explains how to add to it.
+Orvii is a three-person collective. Everything public lives in this organization; everything here explains how to add to it.
 
 ## The research set
 

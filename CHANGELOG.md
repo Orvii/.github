@@ -1,5 +1,12 @@
 # Changelog
 
+## [2026-12-26] - the collective grows to three
+
+### Modified
+- `profile/README.md` — team size updated throughout; welcomes [vrdons](https://github.com/vrdons) and keeps the two-reviewer rule.
+- `profile/hero.svg` — accessible description reflects the three-person collective.
+- `CONTRIBUTING.md` — team size updated.
+
 ## [2026-10-06] - research set grows to nine: ts-lto-research joins the diagram
 
 ### Modified
