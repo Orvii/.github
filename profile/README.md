@@ -102,7 +102,7 @@ What can a three-person team with no GPU cluster legitimately contribute to a fi
 - **Small ships.** A finding published today beats a magnum opus published never. Repos start small and grow in public.
 - **Root cause over symptom.** A fixed bug ships together with the test that would have caught it. Patches that don't outlive their author aren't fixes.
 - **Honest labels.** Alpha means alpha. Small numbers get published as-is; the trend line is the point, not the vanity metric.
-- **Two reviewers minimum.** Members of the collective review one another's work. No self-merges on anything that ships.
+- **Review proportional to risk.** Substantive changes require one independent reviewer; critical architectural and security changes require two. Minor documentation and typo fixes may be self-merged. Urgent fixes may be merged before review when necessary, with a follow-up review.
 
 ## Field notes
 
